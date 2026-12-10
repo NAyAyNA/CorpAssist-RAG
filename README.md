@@ -56,52 +56,7 @@ When an employee asks a question:
 
 ### RAG Workflow
 
-```text
-              DOCUMENT INGESTION
 
-       Policy Documents (PDF / HTML / MD / TXT)
-                         |
-                         v
-                  Text Extraction
-                         |
-                         v
-                    Text Chunking
-                         |
-                         v
-                  Jina Embeddings
-                         |
-                         v
-                Supabase Vector Store
-
-
-               QUESTION ANSWERING
-
-                  Employee Query
-                         |
-                         v
-                   React Frontend
-                         |
-                         v
-                  Express Backend
-                         |
-                         v
-                 Jina Embeddings
-                         |
-                         v
-              Supabase Similarity Search
-                         |
-                         v
-                Relevant Policy Chunks
-                         |
-                         v
-                    Gemini API
-                         |
-                         v
-              Answer + Source References
-                         |
-                         v
-                   React Frontend
-```
 
 ## Project Structure
 
