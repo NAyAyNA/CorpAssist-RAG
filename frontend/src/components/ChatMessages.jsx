@@ -117,11 +117,11 @@ export default function ChatMessages({ messages, isTyping }) {
 
         {isTyping && (
           <div className="message">
-            <div className="message-avatar assistant">PP</div>
+            <div className="message-avatar assistant">CA</div>
 
             <div className="message-body">
               <div className="message-meta">
-                <span className="message-author">PolicyPilot</span>
+                <span className="message-author">CorpAssist</span>
                 <span className="message-time">typing…</span>
               </div>
 
